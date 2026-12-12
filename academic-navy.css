@@ -1,0 +1,82 @@
+/* Typora 主题 · Academic Navy · 深蓝学术风 · 放入 themes/ 目录后在偏好中启用 */
+:root{--bg-color:#ffffff;--text-color:#222222;--md-char-color:#aaaaaa;--meta-content-color:#666666;--primary-color:#23377b;--primary-btn-border-color:#23377b;--primary-btn-text-color:#ffffff;--window-border:#dddddd;--active-file-bg-color:#23377b;--active-file-text-color:#ffffff;--active-file-border-color:#23377b;--side-bar-bg-color:#f5f5f5;--item-hover-bg-color:#e8e8e8;--item-hover-text-color:#222222;--monospace:"Cascadia Code",Consolas,"Courier New",monospace;--blur-text-color:#c4c4c4}
+html{font-size:16px}
+body{background:#ffffff;color:#222222;font-family:Georgia,"Times New Roman","FangSong",STFangsong,"FangSong_GB2312","Songti SC",serif}
+#write{max-width:820px;margin:0 auto;padding:35.83px;font-size:14.33px;line-height:1.6;letter-spacing:.18px;text-align:left;caret-color:#23377b}
+#write p{margin:.75em 0;}
+#write ::selection{background:#23377b;color:#d8dee9}
+#write strong{font-family:Georgia,"Times New Roman","Yu Mincho","Hiragino Mincho ProN","Noto Serif JP","Noto Serif SC","Source Han Serif SC","SimSun",serif;font-weight:700}
+#write em{font-family:Georgia,"Times New Roman","FangSong",STFangsong,"FangSong_GB2312","Songti SC",serif;font-style:italic}
+#write mark{background:#23377b;color:#d8dee9;padding:0 2.69px}
+#write del{color:#7a7a7a}
+#write sub,#write sup{font-size:75%}
+#write a{color:#23377b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2.69px}
+#write a:hover{color:#4a63a8}
+#write code{font-family:"Cascadia Code",Consolas,"Courier New",monospace;background:#f0f0f0;color:#23377b;border:1px solid #e0e0e0;border-radius:3px;padding:0 2.69px;font-size:.88em}
+#write h1{font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;font-size:2.2em;font-weight:700;color:#1a1a1a;text-align:center;text-transform:none;letter-spacing:.9px;margin:32.25px 0 19.71px;line-height:1.35;border-bottom:2px solid #23377b;padding-bottom:8.96px}
+#write h2{font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;font-size:1.55em;font-weight:700;color:#1c1c1c;text-align:center;text-transform:none;letter-spacing:0.45px;margin:28.67px 0 16.13px;line-height:1.35;border-bottom:1px solid #23377b;padding-bottom:7.17px}
+#write h3{font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;font-size:1.35em;font-weight:700;color:#1f1f1f;text-align:left;text-transform:none;letter-spacing:0.18px;margin:25.08px 0 14.33px;line-height:1.35;border-bottom:0.5px solid #23377b;padding-bottom:5.38px}
+#write h4{font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;font-size:1.2em;font-weight:700;color:#222222;text-align:left;text-transform:none;letter-spacing:0.27px;margin:21.5px 0 8.96px;line-height:1.4}
+#write h5{font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;font-size:1.1em;font-weight:700;color:#262626;text-align:left;text-transform:none;letter-spacing:0.09px;margin:17.92px 0 7.17px;line-height:1.4}
+#write h6{font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;font-size:1em;font-weight:700;color:#23377b;text-align:left;text-transform:uppercase;letter-spacing:.9px;margin:17.92px 0 7.17px;line-height:1.4}
+#write ul{list-style-type:disc;padding-left:1.9em;margin:.4em 0}
+#write ul ul{list-style-type:circle}
+#write ul ul ul{list-style-type:square}
+#write ol{list-style-type:upper-roman;padding-left:2.2em;margin:.4em 0}
+#write ol ol{list-style-type:lower-alpha}
+#write ol ol ol{list-style-type:lower-roman}
+#write ul,#write ol{list-style-position:outside}
+#write li{line-height:1.5}
+#write li p{margin:.2em 0}
+#write .task-list-item>input{accent-color:#23377b}
+#write blockquote{margin:.6em 0;padding:3.58px 17.92px;line-height:1.45;font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;color:#444444;font-size:100%;border-radius:0px;text-align:center;border-left:none;background:#ffffff;}
+#write blockquote blockquote{margin:.4em 0;padding:3.58px 16.13px;color:#3c3c3c;font-size:100%;font-family:"Century Gothic","Apple Gothic","URW Gothic","Trebuchet MS","Kaiti SC",KaiTi,STKaiti,"Source Han Serif SC",serif;border:none;border-left:3px solid #23377b;background:#e5e5e5;}
+#write blockquote blockquote::before{content:none}
+#write blockquote blockquote::after{content:none}
+#write blockquote p{margin:.15em 0}
+#write .md-fences{background:#ffffff;color:#2b2b2b;border:none;border-radius:0;padding:7.17px 0;line-height:1.55;font-family:"Cascadia Code",Consolas,"Courier New",monospace;font-size:.88em}
+#write .cm-s-inner .cm-keyword{color:#4c6f9e}
+#write .cm-s-inner .cm-string{color:#5c7d45}
+#write .cm-s-inner .cm-comment{color:#6d778c}
+#write .cm-s-inner .cm-number{color:#8a5f92}
+#write .cm-s-inner .cm-def{color:#2f7f95}
+#write .cm-s-inner .cm-variable{color:#2b2b2b}
+#write .cm-s-inner .cm-builtin{color:#3a7d75}
+#write .cm-s-inner .cm-tag{color:#4c6f9e}
+#write .cm-s-inner .cm-attribute{color:#5a6478}
+#write .cm-s-inner .cm-operator{color:#4c6f9e}
+#write .cm-s-inner .cm-atom{color:#8a5f92}
+#write .cm-s-inner .cm-meta{color:#6d778c}
+#write .cm-s-inner .cm-error{color:#b04a54}
+#write .cm-s-inner .CodeMirror-gutters{background:#ffffff;color:#aaaaaa;border:none;border-right:1px solid #dddddd}
+#write .cm-s-inner .CodeMirror-linenumber{color:#aaaaaa;padding:0 10.75px 0 3.58px}
+#write .cm-s-inner .CodeMirror-cursor{border-left:1px solid #23377b}
+#write .cm-s-inner div.CodeMirror-selected{background:#dcdcdc}
+#write .cm-s-inner .CodeMirror-activeline-background{background:#ffffff}
+#write .cm-s-inner .CodeMirror-matchingbracket{text-decoration:underline;color:#23377b}
+#write .code-tooltip,#write .md-lang{color:#23377b;background:#f6f6f6}
+#write table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.92em}
+#write th,#write td{padding:6.27px 8.96px;border:1px solid #e0e0e0}
+#write th{background:#f2f2f2;color:#23377b;font-weight:600;text-align:left}
+#write td{text-align:left}
+#write tbody tr:nth-child(even){background:#f8f8f8}
+#write hr{margin:1.6em auto;width:100%;border:none;border-top:1px solid #e0e0e0;}
+#write img{max-width:100%;border-radius:2px;}
+#write .md-toc{background:#ffffff;font-size:12.54px;color:#23377b;padding:10.75px 14.33px;border-radius:4px;}
+#write .md-toc a{color:#23377b}
+#write .md-toc-h2{padding-left:14.33px}#write .md-toc-h3{padding-left:28.67px}
+#write sup.md-footnote{font-size:10.75px;color:#23377b}
+#write .md-def-footnote{font-size:10.75px;color:#666666;border-top:1px solid #dddddd;padding-top:5.38px;margin-top:8.96px}
+#write .md-meta-block{background:#f5f5f5;color:#666666;border:1px solid #ececec;border-radius:4px;padding:8.96px 12.54px;font-size:.85em;opacity:.9}
+#write .mathjax-block,#write mjx-container{font-size:100%;color:#222222;text-align:center;margin:.9em 0;font-family:Georgia,"Times New Roman",serif;font-style:italic}
+#write .math-inline{color:#222222}
+#write .md-meta{color:#aaaaaa}
+.on-focus-mode .md-end-block:not(.md-focus):not(.md-focus-container){color:#c4c4c4!important}
+.on-focus-mode .md-end-block:not(.md-focus):not(.md-focus-container) img{opacity:.5}
+.on-focus-mode .md-focus,.on-focus-mode .md-focus-container{color:#222222}
+#typora-source{font-family:"Cascadia Code",Consolas,"Courier New",monospace}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#f4f4f4}
+::-webkit-scrollbar-thumb{background:#c8c8c8;border-radius:5px}
+::-webkit-scrollbar-thumb:hover{background:#23377b}
+@media print{@page{size:A4;margin:2cm}#write{max-width:100%;padding:0}#write h1,#write h2{page-break-after:avoid}#write pre,#write table,#write blockquote{page-break-inside:avoid}#write p{orphans:2;widows:2}}
